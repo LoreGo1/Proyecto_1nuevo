@@ -1,0 +1,114 @@
+ body {
+    background-color: rgba(226, 226, 226, 0.986)
+}
+header{
+    background-color: rgba(45, 158, 202, 0.986)
+
+}
+footer{
+    background-color: rgba(9, 97, 151, 0.712);
+    padding: 6px;
+}
+img{
+    width: 450px;
+    height: 300px;
+     border: 5px solid rgb(2, 0, 0);
+   
+}
+#container1{
+  background-color: rgba(204, 222, 233, 0.986);
+  padding: 20px;
+  margin: 20px;
+    text-align: left;
+}
+#container2{
+  text-align: right;
+
+}
+#container3{
+    background-color: rgba(9, 97, 151, 0.712);
+  padding: 20px;
+  margin: 20px;
+    text-align: right;
+}
+#container4{
+    background-color: rgba(195, 199, 199, 0.986);
+  padding: 20px;
+  margin: 20px;
+    text-align: right;
+}
+#container6{
+    text-align: right;
+}
+
+.row {
+  flex-wrap: wrap;
+    justify-content: center;
+  display: grid;
+  grid-template-columns: 85% 15%;
+}
+.barralado {
+    min-width: 200px;
+    max-width: 250px;
+    box-sizing: border-box;
+    text-align: center;
+    padding: 10px;
+}
+.main {
+  font-size: 18px;
+  line-height: 1.6;
+}
+nav{
+    background-color: rgba(204, 222, 233, 0.986);
+    padding: 10px;
+    text-align: center;
+}
+#container4{
+    text-align: left;
+
+}
+.ok {
+  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: 15% 85%;
+}
+.okay {
+    min-width: 200px;
+    max-width: 250px;
+    box-sizing: border-box;
+    text-align: center;
+    padding: 10px;
+}
+.main1 {
+  font-size: 18px;
+  line-height: 1.6;
+}
+.okiss {
+  flex-wrap: wrap;
+    justify-content: center;
+  display: grid;
+  grid-template-columns: 85% 15%;
+}
+.si {
+    min-width: 200px;
+    max-width: 250px;
+    box-sizing: border-box;
+    text-align: center;
+    padding: 10px;
+}
+.dok {
+  font-size: 18px;
+  line-height: 1.6;
+}
+a{
+    color: rgb(138, 137, 137);
+}
+h1{
+  font-family:'Trebuchet MS';
+  font-size:xx-large;
+  color:aliceblue
+}
+h2, h3{
+    font-family: 'Trebuchet MS';
+    color: rgb(101, 123, 143);
+}
